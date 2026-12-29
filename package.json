@@ -22,6 +22,8 @@
     "agent-skills"
   ],
   "scripts": {
+    "guard": "node scripts/git-guard.mjs",
+    "guard:install": "node scripts/git-guard.mjs install",
     "test": "node --test",
     "check": "node bin/realitygate.mjs check",
     "selftest": "node bin/realitygate.mjs selftest",
